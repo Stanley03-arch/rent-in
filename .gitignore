@@ -1,633 +1,94 @@
-# ===============================================
-# Comprehensive .gitignore for Django + Vite Project
-# ===============================================
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🚨 SECURITY & SENSITIVE FILES - NEVER COMMIT!
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# =========================
+# ENV & SECRETS (NEVER COMMIT)
+# =========================
 .env
-.env.local
-.env.*.local
-.env.development
-.env.production
-.env.test
-.env.staging
-.env.example.local
-.secret
-.secrets
-secrets.yml
-secrets.yaml
-secrets.json
-config.json
-firebase-key.json
-google-key.json
-aws-credentials.ini
-credentials.json
-serviceAccountKey.json
+.env.*
 *.key
 *.pem
 *.crt
 *.p12
-*.pfx
-id_rsa
-id_dsa
-*.keystore
-*.jks
-*.cert
-*.cer
-known_hosts
-authorized_keys
-htpasswd
-.git-credentials
+credentials.json
+serviceAccountKey.json
 
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🐍 PYTHON & DJANGO
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Byte-compiled / optimized / DLL files
+# =========================
+# PYTHON / DJANGO
+# =========================
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
+*.pyc
 .Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-pip-wheel-metadata/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# Django
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-media/
-!media/.gitkeep
-staticfiles/
-!staticfiles/.gitkeep
-
-# PyInstaller
-*.manifest
-*.spec
-
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.py,cover
-.hypothesis/
-.pytest_cache/
-cover/
-
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pyre type checker
-.pyre/
-
-# pytype static type analyzer
-.pytype/
-
-# Cython debug symbols
-cython_debug/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# ⚛️ NODE.JS / VITE / REACT / TYPESCRIPT
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Dependencies
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
-.pnpm-debug.log*
-
-# Build output
-dist/
-dist-ssr/
-*.tsbuildinfo
-.next/
-out/
-.nuxt/
-
-# Vite
-.cache/
-.temp/
-.env.production.local
-.env.development.local
-.env.test.local
-
-# Parcel
-.parcel-cache/
-
-# Storybook
-storybook-static/
-
-# Gatsby
-.cache/
-public
-
-# Angular
-/.angular/
-
-# Svelte
-.svelte-kit/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🗄️ DATABASES
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# SQLite
-*.sqlite
-*.sqlite3
-*.db
-*.db-journal
-
-# MySQL
-*.frm
-*.myd
-*.myi
-*.ibd
-
-# PostgreSQL
-*.pid
-*.postgres
-postgresql_data/
-
-# MongoDB
-mongod.log
-*.ns
-*.0
-*.1
-*.2
-
-# Redis
-dump.rdb
-redis.conf
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🖥️ OPERATING SYSTEM FILES
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# macOS
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-.AppleDouble
-.LSOverride
-Icon
-.DocumentRevisions-V100
-.fseventsd
-.Spotlight-V100
-.TemporaryItems
-.Trashes
-.VolumeIcon.icns
-.com.apple.timemachine.donotpresent
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
-.DS_Store
-._.DS_Store
-**/.DS_Store
-
-# Windows
-Thumbs.db
-Desktop.ini
-$RECYCLE.BIN/
-*.cab
-*.msi
-*.msm
-*.msp
-
-# Linux
-*~
-.fuse_hidden*
-.directory
-.Trash-*
-.nfs*
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 💻 IDE & EDITOR FILES
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# VSCode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-!.vscode/*.code-snippets
-.history/
-
-# JetBrains IDEs
-.idea/
-*.iws
-*.iml
-*.ipr
-.idea_modules/
-
-# Visual Studio
-.vs/
-.vscode/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# Eclipse
-.settings/
-.classpath
-.project
-
-# NetBeans
-nbproject/private/
-build/
-nbbuild/
-dist/
-nbdist/
-.nb-gradle/
-
-# PyCharm
-.idea/
-.idea/*.xml
-.idea/*.iml
-.idea/modules.xml
-.idea/vcs.xml
-.idea/workspace.xml
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🐳 DOCKER & CONTAINERS
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Docker
-Dockerfile
-docker-compose.yml
-docker-compose.*.yml
-.dockerignore
-docker-data/
-
-# Kubernetes
-*.kubeconfig
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 📦 DEPENDENCIES & PACKAGE MANAGERS
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Python
+.venv/
 venv/
 env/
-.venv/
 ENV/
-env.bak/
-venv.bak/
-Pipfile.lock
-poetry.lock
-pyproject.toml
 
-# Node.js
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
-shrinkwrap.yaml
-
-# Ruby
-.rbenv-version
-.bundle/
-vendor/bundle/
-
-# Go
-vendor/
-go.sum
-
-# Rust
-Cargo.lock
-target/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🧪 TESTING & COVERAGE
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Coverage reports
-coverage/
-.nyc_output/
-
-# Test results
-test-results/
-test-reports/
-*.trx
-*.junit
-
-# Cypress
-cypress/videos/
-cypress/screenshots/
-cypress/downloads/
-
-# Playwright
-test-results/
-playwright-report/
-
-# Jest
-jest-cache/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🚀 BUILD & DEPLOYMENT
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Build directories
-build/
-dist/
-out/
-target/
-public/build/
-
-# Compiled files
-*.com
-*.class
-*.dll
-*.exe
-*.o
-*.so
-*.dylib
-*.pyc
-
-# Archives
-*.7z
-*.dmg
-*.gz
-*.iso
-*.jar
-*.rar
-*.tar
-*.zip
-*.tar.gz
-*.tgz
-
-# Logs
-logs/
+# Django
+db.sqlite3
+db.sqlite3-journal
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
-pnpm-debug.log*
-firebase-debug.log
-*.log.*
 
-# Temporary files
-*.tmp
-*.temp
-temp/
-tmp/
+# Collected static files (output only)
+staticfiles/
+
+# Media uploads
+media/
+!media/.gitkeep
+
+# =========================
+# NODE / VITE
+# =========================
+node_modules/
+dist/
+dist-ssr/
 .cache/
 .temp/
 
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🖼️ MEDIA & BINARY FILES
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.ico
-!logo.png
-!favicon.ico
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
-# Audio/Video
-*.mp3
-*.mp4
-*.wav
-*.mov
-*.avi
+# =========================
+# PACKAGE MANAGERS (KEEP LOCK FILES)
+# =========================
+# DO NOT IGNORE:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
 
-# Documents
-*.pdf
-*.doc
-*.docx
-*.xls
-*.xlsx
-*.ppt
-*.pptx
+# =========================
+# IDEs
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.vs/
 
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 📱 FRAMEWORK SPECIFIC
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Django
-*.pot
-*.po
-*.mo
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
 
-# React Native
-.expo/
-.expo-shared/
-assets/images/
+# =========================
+# TESTING
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
 
-# Flutter
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
-.pub-cache/
-.pub/
-/build/
+# =========================
+# BUILD / TEMP
+# =========================
+build/
+tmp/
+temp/
 
-# Android
-*.apk
-*.ap_
-*.dex
-*.class
-bin/
-gen/
-local.properties
-
-# iOS
-*.mode1v3
-*.mode2v3
-*.moved-aside
-*.pbxuser
-*.perspectivev3
-**/*.xcodeproj/*
-!**/*.xcodeproj/project.pbxproj
-!**/*.xcodeproj/xcshareddata/
-**/*.xcworkspace/*
-!**/*.xcworkspace/contents.xcworkspacedata
-Podfile.lock
-Pods/
-xcuserdata/
-*.xcscmblueprint
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 📊 DATA & ANALYTICS
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Analytics
-analytics/
-reports/
-*.csv
-*.tsv
-*.xlsx
-
-# Machine Learning models
-*.h5
-*.pkl
-*.joblib
-*.model
-models/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🛠️ DEVELOPMENT TOOLS
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# ESLint
-.eslintcache
-
-# Stylelint
-.stylelintcache
-
-# Babel
-.babelrc
-
-# Prettier
-.prettierrc
-.prettierignore
-
-# Commitizen
-.czrc
-
-# Husky
-.husky/_/
-
-# Lerna
-lerna-debug.log*
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🎯 PROJECT SPECIFIC - DJANGO + VITE
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Django migrations (except __init__.py)
-*/migrations/*.py
-!*/migrations/__init__.py
-
-# Django static files (collected, not source)
-static/
-
-# Django media files
-media/
-
-# Vite/Vue/React specific
-.eslintrc.js
-.prettierrc.js
-postcss.config.js
-tailwind.config.js
-vite.config.js
-vite.config.ts
-
-# Cache directories
-.cache/
-.parcel-cache/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🌐 WEB SERVER & HOSTING
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Apache
-.htaccess
-httpd.conf
-
-# Nginx
-nginx.conf
-sites-available/
-sites-enabled/
-
-# Caddy
-Caddyfile
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 📝 DOCUMENTATION
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Generated documentation
-docs/_build/
-docs/_static/
-docs/_templates/
-site/
-
-# MkDocs
-site/
-
-# Sphinx
-_build/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🚨 CUSTOM RULES FOR YOUR PROJECT
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Add project-specific files to ignore below:
-
-# Your project's database (if using SQLite)
-rent_in_db.sqlite3
-
-# Local development settings
-local_settings.py
-
-# M-Pesa test credentials
-mpesa_test_keys.json
-
-# Currency conversion cache
-exchange_rates_cache.json
-
-# Session files
-*.session
-
-# Upload test files
-uploads/
-!uploads/.gitkeep
-
-# Backup files
-*.bak
-*.backup
-*.old
-*.orig
-*~
-
-# Temp project files
-.project
-*.project
-.classpath
-*.classpath
-.settings/
-*.settings/
-
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 🎯 FINAL NOTES
-# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Remember:
-# 1. NEVER commit .env files or any file containing secrets
-# 2. Add project-specific binary files to .gitattributes if needed
-# 3. Use git lfs for large files if necessary
-# 4. Run `git check-ignore -v filename` to check if a file is ignored
-# 5. Update this file as your project evolves
-
-# End of .gitignore
+# =========================
+# ARCHIVES
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.rar
